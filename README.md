@@ -6,11 +6,11 @@ Cybersecurity professional with hands-on experience in Endpoint Security, EDR, D
 
 Currently expanding my technical expertise into API Security and AI Security, with a focus on hands-on labs, security testing, threat detection and defensive security.
 
--🛡️ Cybersecurity: Endpoint Security, EDR, DLP & Security Operations
+- 🛡️ Cybersecurity: Endpoint Security, EDR, DLP & Security Operations
 
--🔐 Current Focus: API Security & AI Security
+- 🔐 Current Focus: API Security & AI Security
 
--🧪 Hands-on: Security Labs, Detection, Investigation & Security Testing
+- 🧪 Hands-on: Security Labs, Detection, Investigation & Security Testing
 
 - 📫 Email: **edcarlosdejesus1@gmail.com**
 
