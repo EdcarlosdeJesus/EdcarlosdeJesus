@@ -26,8 +26,6 @@ I focus on continuous learning through hands-on labs, security research and prac
 
 ## 🛡️ Core Skills & Technologies
 
-## 🛡️ Core Skills & Technologies
-
 ### Cybersecurity
 - Endpoint Security
 - EDR / Endpoint Detection & Response
