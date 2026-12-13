@@ -16,8 +16,13 @@ Currently expanding my technical expertise into API Security and AI Security, wi
 
 - 📄 LinkedIn: www.linkedin.com/in/ed-carlos-de-jesus-37a2831a0
 
-## Objectivo
-Minha jornada pela tecnologia me levou a desenvolver uma paixão pela segurança cibernética, e agora estou ansioso para fazer a transição para essa área, visando especificamente ingressar em um Centro de Operações de Segurança (SOC) como Analista de Nível 1.
+## 🎯 Career Objective
+
+My goal is to continue growing as a Cybersecurity professional while expanding my expertise across Blue Team, Security Operations, API Security and AI Security.
+
+I am particularly interested in applying my hands-on experience in Endpoint Security, EDR, DLP, threat detection and incident investigation, while developing deeper expertise in application and API security.
+
+I focus on continuous learning through hands-on labs, security research and practical projects, with the goal of developing solutions to real-world cybersecurity challenges.
 
 ## Portfolio
   Este é o meu portfólio de segurança cibernética,estou ansioso para ingressar em uma organização com visão de futuro, onde minhas habilidades e entusiasmo pela segurança possam causar um impacto significativo.
