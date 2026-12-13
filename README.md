@@ -1,14 +1,20 @@
-<h1 align="center">oi 👋, Me chamo Ed carlos de Jesus</h1>
-<h3 align="center">Apaixonado por tecnologia</h3>
+<h1 align="center">👋, Hi, I'm Ed carlos de Jesus</h1>
+<h3 align="center">Cybersecurity Professional | Blue Team | Endpoint Security | API Security | AI Security</h3>
 <a href="https://www.linkedin.com/in/ed-carlos-de-jesus-37a2831a0"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-- 🌱 Finalizando Faculdade **Cibersegurança**
+Cybersecurity professional with hands-on experience in Endpoint Security, EDR, DLP, Email Security and Security Operations.
 
-- 💬 Foco em Blue team - Analista Soc
+Currently expanding my technical expertise into API Security and AI Security, with a focus on hands-on labs, security testing, threat detection and defensive security.
 
-- 📫 Você me acha através do e-mail **edcarlosdejesus1@gmail.com**
+-🛡️ Cybersecurity: Endpoint Security, EDR, DLP & Security Operations
 
-- 📄 Minhas experiências e competências www.linkedin.com/in/ed-carlos-de-jesus-37a2831a0
+-🔐 Current Focus: API Security & AI Security
+
+-🧪 Hands-on: Security Labs, Detection, Investigation & Security Testing
+
+- 📫 Email: **edcarlosdejesus1@gmail.com**
+
+- 📄 LinkedIn: www.linkedin.com/in/ed-carlos-de-jesus-37a2831a0
 
 ## Objectivo
 Minha jornada pela tecnologia me levou a desenvolver uma paixão pela segurança cibernética, e agora estou ansioso para fazer a transição para essa área, visando especificamente ingressar em um Centro de Operações de Segurança (SOC) como Analista de Nível 1.
