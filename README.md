@@ -24,6 +24,52 @@ I am particularly interested in applying my hands-on experience in Endpoint Secu
 
 I focus on continuous learning through hands-on labs, security research and practical projects, with the goal of developing solutions to real-world cybersecurity challenges.
 
+## 🛡️ Core Skills & Technologies
+
+## 🛡️ Core Skills & Technologies
+
+### Cybersecurity
+- Endpoint Security
+- EDR / Endpoint Detection & Response
+- Security Operations
+- Incident Investigation & Response
+- Threat Detection
+- Data Loss Prevention (DLP)
+
+### Security Platforms
+- SentinelOne
+- Forcepoint
+- Proofpoint
+- Lumu
+
+### Security Frameworks & Concepts
+- MITRE ATT&CK
+- OWASP
+- Incident Response
+- Threat Intelligence
+- Security Monitoring
+- Security Testing
+
+### Current Technical Focus
+- API Security
+- OWASP API Security Top 10
+- Authentication & Authorization
+- API Security Testing
+- AI Security
+- Prompt Security
+- AI Threat Detection & Mitigation
+
+
+
+
+
+
+
+
+
+
+
+
 ## Portfolio
   Este é o meu portfólio de segurança cibernética,estou ansioso para ingressar em uma organização com visão de futuro, onde minhas habilidades e entusiasmo pela segurança possam causar um impacto significativo.
 
