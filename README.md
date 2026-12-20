@@ -60,25 +60,17 @@ I focus on continuous learning through hands-on labs, security research and prac
 
 
 
-
-
-
-
-
-
-
-
 ## Portfolio
-  Este é o meu portfólio de segurança cibernética,estou ansioso para ingressar em uma organização com visão de futuro, onde minhas habilidades e entusiasmo pela segurança possam causar um impacto significativo.
+This is my cybersecurity portfolio. I am eager to join a forward-thinking organization where my skills and enthusiasm for security can make a significant impact.
 
-# Visão geral do projeto
-|        Projeto         |       | Link
-|------------------------|-------|-----------------|
-|      Network Analysis  |       | <a href ="https://github.com/EdcarlosdeJesus/Projetos-de-Rede"> Projetos de Rede </a>|
-|      Desafios Bootcamp |       | <a href ="https://github.com/EdcarlosdeJesus/Projetos-Dio.me/blob/main/README.md">Bootcamp Santander2024</a>|    
-|      Analista Soc      |       |<a href ="https://github.com/EdcarlosdeJesus/tryhackme-Soc/blob/main/README.md"> Estudos e Labs sobre Soc</a>|
+# Project Overview
+|         Project         |        | Link
+|-------------------------|--------|-----------------|
+|      Network Analysis   |        | <a href ="https://github.com/EdcarlosdeJesus/Projetos-de-Rede"> Network Designs </a>|
+|     Bootcamp Challenges |        | <a href ="https://github.com/EdcarlosdeJesus/Projetos-Dio.me/blob/main/README.md">Bootcamp Santander2024</a>|    
+|     Social Analyst      |        |<a href ="https://github.com/EdcarlosdeJesus/tryhackme-Soc/blob/main/README.md"> Studies and Labs on Soc</a>|
 
-## Ferramentas
+## Tools
 
  
 <div>
@@ -89,18 +81,6 @@ I focus on continuous learning through hands-on labs, security research and prac
 <div>
       <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
