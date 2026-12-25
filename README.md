@@ -69,6 +69,7 @@ This is my cybersecurity portfolio. I am eager to join a forward-thinking organi
 |      Network Analysis   |        | <a href ="https://github.com/EdcarlosdeJesus/Projetos-de-Rede"> Network Designs </a>|
 |     Bootcamp Challenges |        | <a href ="https://github.com/EdcarlosdeJesus/Projetos-Dio.me/blob/main/README.md">Bootcamp Santander2024</a>|    
 |     Social Analyst      |        |<a href ="https://github.com/EdcarlosdeJesus/tryhackme-Soc/blob/main/README.md"> Studies and Labs on Soc</a>|
+|      Api Security       |        |<a href ="https://github.com/EdcarlosdeJesus/API-Security-Lab-Cequence/tree/main">  Api Security Labs</a>|
 
 ## Tools
 
